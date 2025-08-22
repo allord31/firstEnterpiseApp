@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application xmlns="https://jakarta.ee/xml/ns/jakartaee"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/application_9.xsd"
+             version="9">
+    <display-name>My Enterprise Application</display-name>
+
+    <!-- موديول الويب -->
+    <module>
+        <web>
+            <web-uri>de.alwardy-web-module-1.0-SNAPSHOT.war</web-uri>
+            <context-root>/myApp</context-root>
+        </web>
+    </module>
+
+    <!-- موديول الأعمال -->
+    <module>
+        <ejb>business-logic.jar</ejb>
+    </module>
+
+    <!-- موديول إضافي -->
+    <module>
+        <java>utilities.jar</java>
+    </module>
+</application>
